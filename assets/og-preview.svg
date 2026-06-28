@@ -1,0 +1,25 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#F4EDDF"/>
+  <rect x="44" y="44" width="1512" height="812" rx="36" fill="#FFF9EE" stroke="#D7C6A8"/>
+  <circle cx="1340" cy="150" r="180" fill="#F3C1A9" fill-opacity="0.48"/>
+  <circle cx="250" cy="760" r="220" fill="#D8E0C6" fill-opacity="0.7"/>
+  <text x="110" y="155" fill="#A33F1B" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="7">GITHUB LAUNCH TOOLKIT</text>
+  <text x="110" y="285" fill="#1F1A17" font-family="Arial, sans-serif" font-size="92" font-weight="800">ReadmeLaunch</text>
+  <text x="110" y="392" fill="#1F1A17" font-family="Arial, sans-serif" font-size="58" font-weight="700">Turn a rough idea into</text>
+  <text x="110" y="464" fill="#1F1A17" font-family="Arial, sans-serif" font-size="58" font-weight="700">a GitHub-ready launch kit.</text>
+  <text x="110" y="560" fill="#6C645D" font-family="Arial, sans-serif" font-size="30">README draft, repo names, starter issues, launch checklist, and a practical score.</text>
+  <rect x="110" y="640" width="450" height="90" rx="22" fill="#D7643B"/>
+  <text x="150" y="697" fill="white" font-family="Arial, sans-serif" font-size="34" font-weight="700">Zero dependency static app</text>
+  <rect x="900" y="250" width="500" height="390" rx="28" fill="white" stroke="#E7D9C0"/>
+  <rect x="940" y="302" width="260" height="18" rx="9" fill="#2B271F"/>
+  <rect x="940" y="344" width="390" height="14" rx="7" fill="#8A827B"/>
+  <rect x="940" y="382" width="330" height="14" rx="7" fill="#8A827B"/>
+  <rect x="940" y="438" width="162" height="162" rx="81" fill="#DCE5CC"/>
+  <path d="M1020 519C1020 484.206 1048.21 456 1083 456V456C1117.79 456 1146 484.206 1146 519V519C1146 553.794 1117.79 582 1083 582V582C1048.21 582 1020 553.794 1020 519V519Z" fill="#5F6B3B"/>
+  <text x="1050" y="533" fill="#FFF9EE" font-family="Arial, sans-serif" font-size="34" font-weight="800">82</text>
+  <rect x="1140" y="448" width="200" height="18" rx="9" fill="#2B271F"/>
+  <rect x="1140" y="486" width="180" height="14" rx="7" fill="#8A827B"/>
+  <rect x="1140" y="520" width="172" height="14" rx="7" fill="#8A827B"/>
+  <rect x="1140" y="566" width="140" height="44" rx="22" fill="#F4E0D6"/>
+  <text x="1174" y="594" fill="#A33F1B" font-family="Arial, sans-serif" font-size="22" font-weight="700">Promising</text>
+</svg>

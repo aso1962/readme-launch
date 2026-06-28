@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReadmeLaunch</title>
+    <meta
+      name="description"
+      content="Turn a rough project idea into a GitHub-ready launch kit."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">GITHUB LAUNCH TOOLKIT</p>
+        <h1>Shape a tiny project people will actually star.</h1>
+        <p class="hero-copy">
+          Paste a rough idea. ReadmeLaunch turns it into a repo name, README draft,
+          launch checklist, issue seeds, and a practical score for early
+          discoverability.
+        </p>
+        <div class="hero-actions">
+          <button id="load-sample" class="button button-secondary" type="button">
+            Load sample
+          </button>
+          <button id="generate-top" class="button button-primary" type="button">
+            Generate launch kit
+          </button>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="panel input-panel">
+          <div class="panel-head">
+            <h2>Project Input</h2>
+            <p>Keep it concrete. Specific beats clever.</p>
+          </div>
+
+          <form id="idea-form">
+            <label class="field">
+              <span>What are you making?</span>
+              <textarea
+                id="idea"
+                name="idea"
+                rows="5"
+                placeholder="Example: a tiny browser tool that turns a rough project idea into a README draft and launch checklist"
+              ></textarea>
+            </label>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Who is it for?</span>
+                <input
+                  id="audience"
+                  name="audience"
+                  type="text"
+                  placeholder="indie hackers, OSS devs, students"
+                />
+              </label>
+
+              <label class="field">
+                <span>Primary tech</span>
+                <select id="tech" name="tech">
+                  <option value="HTML/CSS/JS">HTML/CSS/JS</option>
+                  <option value="TypeScript">TypeScript</option>
+                  <option value="Python">Python</option>
+                  <option value="Go">Go</option>
+                  <option value="Rust">Rust</option>
+                  <option value="Mixed">Mixed</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="field-grid">
+              <label class="field">
+                <span>Best angle</span>
+                <select id="angle" name="angle">
+                  <option value="developer tool">developer tool</option>
+                  <option value="workflow helper">workflow helper</option>
+                  <option value="template starter">template starter</option>
+                  <option value="visual utility">visual utility</option>
+                  <option value="open source helper">open source helper</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Delivery style</span>
+                <select id="delivery" name="delivery">
+                  <option value="zero setup">zero setup</option>
+                  <option value="copy paste output">copy paste output</option>
+                  <option value="offline friendly">offline friendly</option>
+                  <option value="CLI fast">CLI fast</option>
+                  <option value="demo ready">demo ready</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Why would someone share it?</span>
+              <input
+                id="hook"
+                name="hook"
+                type="text"
+                placeholder="It helps people ship small projects with clearer README and launch copy."
+              />
+            </label>
+
+            <div class="submit-row">
+              <button class="button button-primary" type="submit">
+                Generate
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <section class="results">
+          <article class="panel score-panel">
+            <div class="panel-head">
+              <h2>Starability</h2>
+              <p>Not a vanity score. A launch clarity check.</p>
+            </div>
+            <div class="score-wrap">
+              <div class="score-ring">
+                <span id="score-value">72</span>
+              </div>
+              <div class="score-copy">
+                <h3 id="score-label">Promising</h3>
+                <p id="score-summary">
+                  This idea is specific, quick to try, and easy to describe.
+                </p>
+              </div>
+            </div>
+            <ul id="score-tips" class="chip-list"></ul>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <h2>Name Ideas</h2>
+              <p>Short enough to remember, descriptive enough to trust.</p>
+            </div>
+            <div id="name-ideas" class="name-grid"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <h2>Core Launch Copy</h2>
+              <p>Use this in the repo description and social post.</p>
+            </div>
+            <div class="output-stack">
+              <section class="output-card">
+                <div class="output-head">
+                  <h3>Tagline</h3>
+                  <button class="copy-button" data-copy-target="tagline" type="button">
+                    Copy
+                  </button>
+                </div>
+                <p id="tagline" class="output-text"></p>
+              </section>
+
+              <section class="output-card">
+                <div class="output-head">
+                  <h3>GitHub Description</h3>
+                  <button class="copy-button" data-copy-target="description" type="button">
+                    Copy
+                  </button>
+                </div>
+                <p id="description" class="output-text"></p>
+              </section>
+
+              <section class="output-card">
+                <div class="output-head">
+                  <h3>Share Hook</h3>
+                  <button class="copy-button" data-copy-target="share-hook" type="button">
+                    Copy
+                  </button>
+                </div>
+                <p id="share-hook" class="output-text"></p>
+              </section>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <h2>Feature Bullets</h2>
+              <p>These should read like outcomes, not implementation trivia.</p>
+            </div>
+            <ul id="feature-list" class="bullet-list"></ul>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <h2>Starter Issues</h2>
+              <p>Open a few issues yourself so the repo feels alive on day one.</p>
+            </div>
+            <div id="issue-list" class="issue-grid"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <h2>Launch Checklist</h2>
+              <p>Do these before you post the link anywhere.</p>
+            </div>
+            <ul id="launch-list" class="check-list"></ul>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <h2>README Draft</h2>
+              <p>Copy this into `README.md` and refine from there.</p>
+            </div>
+            <div class="output-head sticky-head">
+              <h3>Generated Markdown</h3>
+              <button class="copy-button" data-copy-target="readme" type="button">
+                Copy
+              </button>
+            </div>
+            <pre id="readme" class="readme-box"></pre>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

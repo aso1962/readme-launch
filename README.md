@@ -1,0 +1,87 @@
+# ReadmeLaunch
+
+Turn a rough project idea into a GitHub-ready launch kit.
+
+ReadmeLaunch is a zero-dependency browser app that helps you shape a small project
+for GitHub before you publish it. Paste an idea and it generates:
+
+- repo name ideas
+- a tagline and short description
+- feature bullets
+- starter issues
+- a README draft
+- a launch checklist
+- a simple "starability" score with suggestions
+
+![ReadmeLaunch preview](./assets/og-preview.svg)
+
+## Why this project
+
+Small developer tools can earn their first stars when they are:
+
+- easy to understand in 10 seconds
+- easy to try without sign-up or setup
+- easy to share with a screenshot or short post
+
+ReadmeLaunch is built around that exact problem.
+
+## Features
+
+- Pure HTML, CSS, and JavaScript
+- No build step
+- Works offline
+- Generates launch copy you can paste into GitHub
+- Includes a Codex-friendly `AGENTS.md`
+
+## Run locally
+
+Open [index.html](./index.html) directly in a browser, or serve the folder:
+
+```bash
+python3 -m http.server 4173
+```
+
+Then open `http://localhost:4173/readme-launch/` if you serve from the workspace root,
+or `http://localhost:4173/` if you serve from inside `readme-launch`.
+
+## Files
+
+```text
+readme-launch/
+  AGENTS.md
+  CONTRIBUTING.md
+  LICENSE
+  README.ja.md
+  README.md
+  app.js
+  index.html
+  styles.css
+  .github/
+    ISSUE_TEMPLATE/
+      bug_report.md
+      feature_request.md
+  assets/
+    og-preview.svg
+```
+
+## How to publish this well
+
+If you want a few early stars, do these before launch:
+
+1. Add 2-3 screenshots or a short GIF.
+2. Keep the repo description under 140 characters.
+3. Use a simple custom demo URL if you deploy it.
+4. Open 3 good first issues yourself.
+5. Post the project with one concrete use case, not a generic announcement.
+
+## Suggested GitHub description
+
+`Turn a rough project idea into a GitHub-ready README, launch checklist, and first issues.`
+
+## Recommended GitHub repo
+
+`aso1962/readme-launch`
+
+## License
+
+MIT
