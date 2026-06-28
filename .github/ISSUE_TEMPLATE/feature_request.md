@@ -16,4 +16,4 @@ Describe the new behavior.
 
 ## Why it matters
 
-How would this make RepoSpark more useful?
+How would this make ReadmeLaunch more useful?
