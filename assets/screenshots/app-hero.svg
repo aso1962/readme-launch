@@ -1,0 +1,24 @@
+<svg width="1400" height="560" viewBox="0 0 1400 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="560" rx="32" fill="#F4EDDF"/>
+  <rect x="32" y="32" width="1336" height="496" rx="28" fill="url(#hero)" stroke="#D7C6A8"/>
+  <text x="96" y="108" fill="#A33F1B" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="5">GITHUB LAUNCH TOOLKIT</text>
+  <text x="96" y="220" fill="#1F1A17" font-family="Arial, sans-serif" font-size="76" font-weight="800">Shape a tiny project</text>
+  <text x="96" y="298" fill="#1F1A17" font-family="Arial, sans-serif" font-size="76" font-weight="800">people will actually star.</text>
+  <text x="96" y="362" fill="#6C645D" font-family="Arial, sans-serif" font-size="28">Repo names, README draft, launch checklist, and starter issues in one pass.</text>
+  <rect x="96" y="406" width="188" height="56" rx="28" fill="#FFFFFF"/>
+  <text x="139" y="442" fill="#1F1A17" font-family="Arial, sans-serif" font-size="22" font-weight="700">Load sample</text>
+  <rect x="302" y="406" width="248" height="56" rx="28" fill="#D7643B"/>
+  <text x="345" y="442" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="700">Generate launch kit</text>
+  <rect x="924" y="118" width="316" height="260" rx="28" fill="#FFF9EE" stroke="#E8D9BE"/>
+  <circle cx="1008" cy="248" r="58" fill="#DCE5CC"/>
+  <circle cx="1008" cy="248" r="38" fill="#5F6B3B"/>
+  <text x="984" y="259" fill="#FFF9EE" font-family="Arial, sans-serif" font-size="30" font-weight="800">82</text>
+  <text x="1086" y="226" fill="#1F1A17" font-family="Arial, sans-serif" font-size="28" font-weight="700">Launch Ready</text>
+  <text x="1086" y="262" fill="#6C645D" font-family="Arial, sans-serif" font-size="18">Specific, quick to try, easy to share.</text>
+  <defs>
+    <linearGradient id="hero" x1="32" y1="32" x2="1368" y2="528" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8EE"/>
+      <stop offset="1" stop-color="#F1DFBE"/>
+    </linearGradient>
+  </defs>
+</svg>

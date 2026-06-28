@@ -1,0 +1,30 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="900" rx="32" fill="#F4EDDF"/>
+  <rect x="32" y="32" width="1336" height="836" rx="28" fill="#FFF9EE" stroke="#D7C6A8"/>
+  <rect x="64" y="64" width="612" height="210" rx="28" fill="#FCF5EA" stroke="#E8D9BE"/>
+  <text x="100" y="122" fill="#1F1A17" font-family="Arial, sans-serif" font-size="30" font-weight="700">Starability</text>
+  <circle cx="164" cy="182" r="46" fill="#DCE5CC"/>
+  <circle cx="164" cy="182" r="30" fill="#5F6B3B"/>
+  <text x="148" y="189" fill="#FFF9EE" font-family="Arial, sans-serif" font-size="22" font-weight="800">82</text>
+  <text x="246" y="168" fill="#1F1A17" font-family="Arial, sans-serif" font-size="26" font-weight="700">Launch Ready</text>
+  <text x="246" y="206" fill="#6C645D" font-family="Arial, sans-serif" font-size="18">Specific, quick to try, and easy to share.</text>
+  <rect x="710" y="64" width="626" height="210" rx="28" fill="#FCF5EA" stroke="#E8D9BE"/>
+  <text x="746" y="122" fill="#1F1A17" font-family="Arial, sans-serif" font-size="30" font-weight="700">Core Launch Copy</text>
+  <rect x="746" y="154" width="520" height="42" rx="14" fill="white" stroke="#E0D3BD"/>
+  <rect x="746" y="214" width="520" height="42" rx="14" fill="white" stroke="#E0D3BD"/>
+  <rect x="64" y="308" width="612" height="254" rx="28" fill="#FCF5EA" stroke="#E8D9BE"/>
+  <text x="100" y="366" fill="#1F1A17" font-family="Arial, sans-serif" font-size="30" font-weight="700">Starter Issues</text>
+  <rect x="100" y="404" width="540" height="48" rx="16" fill="white" stroke="#E0D3BD"/>
+  <rect x="100" y="468" width="540" height="48" rx="16" fill="white" stroke="#E0D3BD"/>
+  <rect x="710" y="308" width="626" height="254" rx="28" fill="#FCF5EA" stroke="#E8D9BE"/>
+  <text x="746" y="366" fill="#1F1A17" font-family="Arial, sans-serif" font-size="30" font-weight="700">Launch Checklist</text>
+  <rect x="746" y="404" width="520" height="12" rx="6" fill="#E8D9BE"/>
+  <rect x="746" y="438" width="482" height="12" rx="6" fill="#E8D9BE"/>
+  <rect x="746" y="472" width="452" height="12" rx="6" fill="#E8D9BE"/>
+  <rect x="64" y="596" width="1272" height="236" rx="28" fill="#151311"/>
+  <text x="100" y="654" fill="#F9F1E4" font-family="Arial, sans-serif" font-size="30" font-weight="700">README Draft</text>
+  <rect x="100" y="688" width="420" height="12" rx="6" fill="#7A7065"/>
+  <rect x="100" y="722" width="520" height="12" rx="6" fill="#7A7065"/>
+  <rect x="100" y="756" width="462" height="12" rx="6" fill="#7A7065"/>
+  <rect x="100" y="790" width="382" height="12" rx="6" fill="#7A7065"/>
+</svg>
